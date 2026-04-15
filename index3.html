@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario</title>
+
+<style>
+
+
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor */
+form{
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Títulos */
+label{
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+/* Efecto al enfocar */
+input:focus{
+    border-color: #2a5298;
+    outline: none;
+    box-shadow: 0 0 5px rgba(42,82,152,0.5);
+}
+
+/* Radios */
+.radio-group{
+    margin-bottom: 15px;
+}
+
+.radio-group input{
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Botón */
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2a5298;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #1e3c72;
+}
+
+/* Responsive */
+@media(max-width: 500px){
+    form{
+        margin: 10px;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+    
+
+    
+
+<form action="https://formspree.io/f/mojyvbkk" method="POST">
+  
+  <label>Nombre:</label>
+  <input type="text" name="nombre" required>
+
+  <label>Apellido:</label>
+  <input type="text" name="apellido" required>
+
+  <label>Correo electrónico:</label>
+  <input type="email" name="email" required>
+
+  <label>Teléfono:</label>
+  <input type="tel" name="telefono">
+
+  <label>Sexo:</label>
+  <div class="radio-group">
+    <input type="radio" name="sexo" value="hombre"> Hombre<br>
+    <input type="radio" name="sexo" value="mujer"> Mujer<br>
+    <input type="radio" name="sexo" value="otro"> Otro
+  </div>
+  <a href="index4.html">IR A LA PAGINA</a>
+  <a href="index.html"></a>
+
+  <button type="submit">Registrar datos</button>
+  
+</form>
+
+</body>
+</html>
